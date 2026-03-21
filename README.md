@@ -1,5 +1,10 @@
-<h1 align="center">Hi 👋, I'm Tanmay Tyagi</h1>
-<h3 align="center">A passionate software developer from India</h3>
+<h1 align="center">Tanmay Tyagi</h1>
+<h3 align="center">Codecel</h3>
+
+
+<div align="center">
+  <img height="700" width="800" src="assets/jpg(1)" />
+</div>
 
 - 🔭 I’m currently working on [Video Processing Pipeline](https://github.com/Tnmae/Vid2ASCII)
 
@@ -7,7 +12,7 @@
 
 - 👯 I’m looking to collaborate on [GPU-Accelerated WOA Implementation and Benchmarking](https://github.com/Tnmae/WOA-GPU)
 
-- 🤝 I’m looking for help with **CUDA and GPU Programming, Self Hosting**
+- 🤝 I’m looking for help with **CUDA, GPU Programming, Self Hosting**
 
 - 📫 How to reach me **ttyagi.2505@gmail.com**
 

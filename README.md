@@ -8,7 +8,7 @@
   <img height="500" width="600" src="assets/jpg(1)" />
 </div>
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <div align="center">
 
@@ -83,17 +83,15 @@
 
 </div>
 
+---
 
-- 🔭 I’m currently working on [Video Processing Pipeline](https://github.com/Tnmae/Vid2ASCII)
+## Yappuchino ☕
 
+- 🔭 I’m currently working on [A Video Processing Pipeline](https://github.com/Tnmae/Vid2ASCII)
 - 🌱 I’m currently learning **FFMPEG C API, System Design, Operating Systems, Networking**
-
 - 👯 I’m looking to collaborate on [GPU-Accelerated WOA Implementation and Benchmarking](https://github.com/Tnmae/WOA-GPU)
-
 - 🤝 I’m looking for help with **CUDA, GPU Programming, Self Hosting**
-
 - 📫 How to reach me **ttyagi.2505@gmail.com**
-
 - ⚡ Fun fact **I use NixOS**
 
 <h3 align="left">Languages and Tools:</h3>

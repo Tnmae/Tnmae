@@ -5,8 +5,84 @@
 
 
 <div align="center">
-  <img height="500" width="600" src="jpg(1)" />
+  <img height="500" width="600" src="assets/jpg(1)" />
 </div>
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+<table>
+<tr>
+
+<td width="33%">
+
+### 🎥 Vid2ASCII  
+<p align="center">
+  <img src="assets/project3.gif" width="250"/>
+</p>
+
+**video → ASCII pipeline**
+
+- Real-time processing using FFmpeg  
+- Multi-threaded pipeline (decode → render)  
+- Hardware acceleration (VAAPI/NVDEC) (TODO)  
+
+**Tech:**  
+`C++` `FFmpeg` `SDL3` `GPU`
+
+[🔗 View Project](https://github.com/Tnmae/Vid2ASCII)
+
+</td>
+
+<td width="33%">
+
+### Terrain Generation in OpenGL
+<p align="center">
+  <img src="assets/project2.gif" width="250"/>
+</p>
+
+**Terrain Generation using: **
+
+- Mid-Point Displacement
+- Fault Formation
+- Fractal Perlin Noise
+- fBM with Value Noise
+
+**Tech:**  
+`C++` `GLAD` `OpenGL`
+
+[🔗 View Project](https://github.com/Tnmae/Perlin-Implementation)
+
+</td>
+
+<td width="33%">
+
+### 📡 OpenGL Rendering Engine
+<p align="center">
+  <img src="assets/project1.gif" width="250"/>
+</p>
+
+**OpenGL Rendering Engine**
+
+- Implemented Blinn-Phong lighting  
+- Depth-based fog effects  
+- Model loading with Assimp  
+- Custom rendering abstractions
+
+
+**Tech:**  
+`C++` `GLAD` `OpenGL` `Assimp`
+
+[🔗 View Project](https://github.com/Tnmae/OpenGL)
+
+</td>
+
+</tr>
+</table>
+
+</div>
+
 
 - 🔭 I’m currently working on [Video Processing Pipeline](https://github.com/Tnmae/Vid2ASCII)
 

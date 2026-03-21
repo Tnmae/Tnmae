@@ -5,7 +5,7 @@
 
 
 <div align="center">
-  <img height="700" width="800" src="jpg(1)" />
+  <img height="500" width="600" src="jpg(1)" />
 </div>
 
 - 🔭 I’m currently working on [Video Processing Pipeline](https://github.com/Tnmae/Vid2ASCII)

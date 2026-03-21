@@ -1,5 +1,6 @@
-<h1 align="center">Tanmay Tyagi</h1>
-<h3 align="center">Codecel</h3>
+<h1>Tanmay Tyagi</h1>
+**`Codecel`**
+
 
 
 <div align="center">

@@ -100,10 +100,10 @@
 
 ---
 
-<a href="https://github.com/Tnmae/github-readme-stats">
+<a href="https://github.com/tnmae/github-readme-stats">
   <img align="center" src="https://github-readme-stats.vercel.app/api?username=tnmae&show_icons=true&theme=radical&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage" />
 </a>
 
-<a href="https://github.com/Tnmae/convoychat">
+<a href="https://github.com/tnmae/convoychat">
   <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=tnmae&langs_count=8&card_width=320&theme=radical&layout=pie" />
 </a>

@@ -58,7 +58,7 @@
 
 <td width="33%">
 
-### 📡 OpenGL Rendering Engine
+### OpenGL Rendering Engine
 <p align="center">
   <img src="assets/project1.gif" width="250"/>
 </p>

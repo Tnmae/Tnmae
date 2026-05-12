@@ -17,7 +17,7 @@
 
 <td width="33%">
 
-### 🎥 Vid2ASCII  
+###  Vid2ASCII  
 <p align="center">
   <img src="assets/project3.gif" width="250"/>
 </p>
@@ -87,12 +87,12 @@
 
 ## Yappuchino ☕
 
-- 🔭 I’m currently working on [A Video Processing Pipeline](https://github.com/Tnmae/Vid2ASCII)
-- 🌱 I’m currently learning **FFMPEG C API, System Design, Operating Systems, Networking**
-- 👯 I’m looking to collaborate on [GPU-Accelerated WOA Implementation and Benchmarking](https://github.com/Tnmae/WOA-GPU)
-- 🤝 I’m looking for help with **CUDA, GPU Programming, Self Hosting**
-- 📫 How to reach me **ttyagi.2505@gmail.com**
-- ⚡ Fun fact **I use NixOS**
+-  I’m currently working on [A Video Processing Pipeline](https://github.com/Tnmae/Vid2ASCII)
+-  I’m currently learning **FFMPEG C API, System Design, Operating Systems, Networking**
+-  I’m looking to collaborate on [GPU-Accelerated WOA Implementation and Benchmarking](https://github.com/Tnmae/WOA-GPU)
+-  I’m looking for help with **CUDA, GPU Programming, Self Hosting**
+-  How to reach me **ttyagi.2505@gmail.com**
+-  Fun fact **I use NixOS**
 
 ## Skill Stack
 

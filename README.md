@@ -42,7 +42,7 @@
   <img src="assets/project2.gif" width="250"/>
 </p>
 
-**Terrain Generation using: **
+**Terrain Generation using:**
 
 - Mid-Point Displacement
 - Fault Formation
